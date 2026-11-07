@@ -3,3 +3,8 @@
 DOMAIN-SUFFIX, photos.google.com
 DOMAIN-SUFFIX, photos.fife.usercontent.google.com
 DOMAIN-SUFFIX, googleusercontent.com
+
+# Apple TV
+DOMAIN-SUFFIX,itunes.apple.com
+DOMAIN-SUFFIX,mzstatic.com
+DOMAIN-SUFFIX,tv.apple.com
